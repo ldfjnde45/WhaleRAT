@@ -1,6 +1,6 @@
 {
   "BOT_TOKEN": "your-bot-token",
-  "ADMIN_ID": "tg-user-id",
+  "ADMIN_ID": "tg-usr-id",
   "PORT": 8080,
   "ADMIN_CODE": "123456",
   "ADMIN_USERNAME": "zidhuxd"
